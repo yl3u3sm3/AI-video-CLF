@@ -23,10 +23,10 @@
 ## 安裝技能
 
 ```powershell
-./install.ps1 -Target claude
+./install.ps1 -Dest <代理的技能資料夾>
 ```
 
-`-Target codex` 或 `all` 亦可。技能裡的 `effects/`、`tools/`、`workflows/` 路徑以本倉庫根目錄為準。
+技能裡的 `effects/`、`tools/`、`workflows/` 路徑以本倉庫根目錄為準。
 
 ## 環境
 
