@@ -1,0 +1,33 @@
+# 來源媒體與大型成片
+*.mp4
+*.mov
+*.mkv
+*.mxf
+*.wav
+*.mp3
+*.m4a
+*.aac
+
+# 暫存、快取與輸出
+.cache/
+cache/
+exports/
+renders/
+
+# 金鑰與依賴
+.env
+*.env
+node_modules/
+
+# 去背與中間檔
+*.webm
+*.bak
+
+
+# 本機素材與產出
+assets/
+素材/
+圖卡/
+示範/
+輸出/
+__pycache__/
